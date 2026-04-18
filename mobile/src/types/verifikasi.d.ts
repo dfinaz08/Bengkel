@@ -1,0 +1,22 @@
+export type VerifikasiRequest = {
+  nomor_ktp: string;
+  jenis_kelamin: "laki_laki" | "perempuan";
+  tempat_tanggal_lahir: string;
+  agama: string;
+  alamat: string;
+  kode_pos: string;
+  nomor_telepon: string;
+  jumlah_tanggungan: number;
+  nama_perusahaan: string;
+  alamat_perusahaan: string;
+  nomor_telepon_perusahaan: string;
+  nama_atasan: string;
+  nomor_telepon_atasan: string;
+  jabatan: string;
+  gaji_perbulan: number;
+  total_pendapatan_perbulan: number;
+  foto: any;
+  foto_ktp: any;
+  foto_kk: any;
+  foto_slip_gaji: any;
+};

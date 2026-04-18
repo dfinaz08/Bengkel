@@ -1,0 +1,23 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": ["./*"],
+      "@my-assets/*": ["./assets/*"],
+      "@my-api/*": ["./src/api/*"],
+      "@my-components/*": ["./src/components/*"],
+      "@my-hooks/*": ["./src/hooks/*"],
+      "@my-libs/*": ["./src/libs/*"],
+      "@my-stores/*": ["./src/stores/*"],
+      "@my-types/*": ["./src/types/*"]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts",
+    "nativewind-env.d.ts"
+  ]
+}
